@@ -3,7 +3,7 @@
 
 # Bar da Virada 2027
 
-**Versão atual: 09.** As instruções de convites manuais e confirmação editável das versões anteriores foram substituídas pelo fluxo abaixo.
+**Versão atual: 10.** As instruções de convites manuais e confirmação editável das versões anteriores foram substituídas pelo fluxo abaixo.
 
 24 opções de drinks, receitas completas por porção, referências fotográficas externas, gesto de arrastar com rotação, inspirado no Tinder, e botões de acessibilidade, qualquer quantidade de favoritos (1 a 24) por cédula, revisão e confirmação editável. Sugestões de receitas ou ingredientes ficam em uma lista para avaliação.
 
@@ -49,3 +49,10 @@ As compras são consolidadas por ingrediente antes do arredondamento. Destilados
 - Rendimento: máximo isolado por receita e estimativa conjunta proporcional ao cardápio e limitada à meta planejada. Ingredientes compartilhados não são contados duas vezes. Excluídos e estoque doméstico não entram no cálculo; rendimentos de frutas são aproximados. O cálculo conjunto é conservador e pode deixar sobras.
 - Cardápio passa a 27 opções (IDs 25–27): vodka com energético, gin com energético tropical e energético cítrico sem álcool. Evite misturar álcool e cafeína. Preços das latas são estimativas; fotografia de vodka é referência externa, duas novas opções ainda sem foto verificada.
 - Substitua Código.gs e Index.html no projeto existente pelas fontes Code.gs e Index.source.html, e publique nova versão da implantação já vinculada ao GitHub. Testes simulados de permissão administrativa, preço inválido e votação nas três novas opções passaram; falta teste no aplicativo publicado.
+
+## Versão 10 — orçamento total e diagnóstico administrativo
+- Padrão de 5 copos totais por pessoa, editável, incluindo opções sem álcool; não é recomendação de consumo. O total é distribuído entre as receitas selecionadas, por votos ou igualmente, sem multiplicar pelo número de receitas. Quando o número de receitas cabe na meta por pessoa, reserva uma porção por pessoa de cada receita; caso contrário, uma por receita quando o total comporta. Restos são distribuídos por maiores frações.
+- A migração inicia uma nova lista local de ajustes para evitar preservar quantidades infladas da versão anterior. Número de pessoas e preços oficiais são preservados; meta e distribuição usam novas chaves locais.
+- Rendimento conjunto aloca primeiro as porções planejadas, sem duplicar ingredientes, e estima porções extras a partir do estoque restante em ordem de ranking. É uma estimativa factível, não uma otimização global.
+- Administração mostra a versão da interface e do servidor, mensagens específicas para ADMIN_PASSWORD ausente ou curta, erros de chamada e acesso pelo botão na aba Preços. A senha permanece privada e deve ter ao menos 12 caracteres. Não altere ou remova a proteção.
+- Publicar ambos os arquivos em nova versão da implantação vinculada. Teste real ainda necessário. Testes de alocação com 0–27 receitas, 0–20 pessoas e 1–8 copos por pessoa passaram nos dois modos.
