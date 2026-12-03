@@ -3,7 +3,7 @@
 
 # Bar da Virada 2027
 
-**Versão atual: 08.** As instruções de convites manuais e confirmação editável das versões anteriores foram substituídas pelo fluxo abaixo.
+**Versão atual: 09.** As instruções de convites manuais e confirmação editável das versões anteriores foram substituídas pelo fluxo abaixo.
 
 24 opções de drinks, receitas completas por porção, referências fotográficas externas, gesto de arrastar com rotação, inspirado no Tinder, e botões de acessibilidade, qualquer quantidade de favoritos (1 a 24) por cédula, revisão e confirmação editável. Sugestões de receitas ou ingredientes ficam em uma lista para avaliação.
 
@@ -42,3 +42,10 @@ As compras são consolidadas por ingrediente antes do arredondamento. Destilados
 - Substitua Código.gs e Index.html com as fontes atualizadas do repositório (Code.gs e Index.source.html). Em Implantar > Gerenciar implantações, edite a implantação vinculada ao GitHub e publique Nova versão. Não use index.html, que é apenas um redirecionamento. Desative implantações antigas desnecessárias, especialmente se contiverem funções públicas temporárias de geração de convites.
 - Na interface, abra Administração no rodapé e informe a senha. A validação e as exclusões são feitas no servidor. O painel permite consultar votos, excluir individualmente com confirmação ou digitar ZERAR para remover todos os votos. Receitas, sugestões e apoios permanecem. Participantes removidos podem votar novamente; não há bloqueio permanente. A senha fica em memória apenas enquanto o painel está aberto e o servidor limita tentativas incorretas.
 - Testes simulados: atualização de voto, recuperação do código formatado, rejeição de senha incorreta, exclusão individual, reset e preservação de sugestões. Falta validar a implantação real.
+
+## Versão 09 — preços oficiais e rendimento
+- Preços oficiais são armazenados nas propriedades do servidor e disponibilizados no resultado compartilhado; somente adminSavePrices, autenticado pela senha ADMIN_PASSWORD, pode alterá-los. A aba Preços é somente leitura para participantes. Valores antigos editados localmente não são importados automaticamente.
+- Lista de compras, inclusões, quantidades, número de pessoas e porções são pessoais, salvos no navegador. A lista considera os preços oficiais. Não é uma lista compartilhada.
+- Rendimento: máximo isolado por receita e estimativa conjunta proporcional ao cardápio e limitada à meta planejada. Ingredientes compartilhados não são contados duas vezes. Excluídos e estoque doméstico não entram no cálculo; rendimentos de frutas são aproximados. O cálculo conjunto é conservador e pode deixar sobras.
+- Cardápio passa a 27 opções (IDs 25–27): vodka com energético, gin com energético tropical e energético cítrico sem álcool. Evite misturar álcool e cafeína. Preços das latas são estimativas; fotografia de vodka é referência externa, duas novas opções ainda sem foto verificada.
+- Substitua Código.gs e Index.html no projeto existente pelas fontes Code.gs e Index.source.html, e publique nova versão da implantação já vinculada ao GitHub. Testes simulados de permissão administrativa, preço inválido e votação nas três novas opções passaram; falta teste no aplicativo publicado.
