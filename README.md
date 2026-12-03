@@ -1,9 +1,9 @@
-> **Implantação informada pelo organizador:** https://script.google.com/macros/s/AKfycbyoHLscLFTdxhXkzt0EeJk2Gw72kYkv5yKulk5JegAhINpL6AmjVzkbAvxt30Qoq8Jw/exec
+> **Implantação informada pelo organizador:** https://script.google.com/macros/s/AKfycbzttM73Smor1nwIvACIoaSpL2gP-q4HY1LJtqPNrA4hzTHWzzMqyOB-Y5-a2yt0JV5p/exec
 > O arquivo `index.html` agora redireciona para o aplicativo oficial. A interface completa está preservada em `Index.source.html`. Para atualizar a interface no Apps Script, copie o conteúdo de `Index.source.html` para o arquivo `Index.html` do Google e publique nova versão da implantação. Não copie o index.html de redirecionamento.
 
 # Bar da Virada 2027
 
-**Versão atual: 10.** As instruções de convites manuais e confirmação editável das versões anteriores foram substituídas pelo fluxo abaixo.
+**Versão atual: 11.** As instruções de convites manuais e confirmação editável das versões anteriores foram substituídas pelo fluxo abaixo.
 
 24 opções de drinks, receitas completas por porção, referências fotográficas externas, gesto de arrastar com rotação, inspirado no Tinder, e botões de acessibilidade, qualquer quantidade de favoritos (1 a 24) por cédula, revisão e confirmação editável. Sugestões de receitas ou ingredientes ficam em uma lista para avaliação.
 
@@ -56,3 +56,7 @@ As compras são consolidadas por ingrediente antes do arredondamento. Destilados
 - Rendimento conjunto aloca primeiro as porções planejadas, sem duplicar ingredientes, e estima porções extras a partir do estoque restante em ordem de ranking. É uma estimativa factível, não uma otimização global.
 - Administração mostra a versão da interface e do servidor, mensagens específicas para ADMIN_PASSWORD ausente ou curta, erros de chamada e acesso pelo botão na aba Preços. A senha permanece privada e deve ter ao menos 12 caracteres. Não altere ou remova a proteção.
 - Publicar ambos os arquivos em nova versão da implantação vinculada. Teste real ainda necessário. Testes de alocação com 0–27 receitas, 0–20 pessoas e 1–8 copos por pessoa passaram nos dois modos.
+
+## Versão 11 — votação e parcial compactas
+- Banner oculto durante votação e na parcial; card e controles ajustados à altura da tela. Ranking e sugestões acessíveis em janelas separadas. Interface V11 compatível com servidor V10; orçamento e administração preservados.
+- Atualize somente Index.html com Index.source.html e publique a versão. Validação visual no aplicativo publicado ainda necessária.
