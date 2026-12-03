@@ -1,4 +1,4 @@
-> **Implantação informada pelo organizador:** https://script.google.com/macros/s/AKfycbzttM73Smor1nwIvACIoaSpL2gP-q4HY1LJtqPNrA4hzTHWzzMqyOB-Y5-a2yt0JV5p/exec
+> **Implantação informada pelo organizador:** https://script.google.com/macros/s/AKfycbyoHLscLFTdxhXkzt0EeJk2Gw72kYkv5yKulk5JegAhINpL6AmjVzkbAvxt30Qoq8Jw/exec
 > O arquivo `index.html` agora redireciona para o aplicativo oficial. A interface completa está preservada em `Index.source.html`. Para atualizar a interface no Apps Script, copie o conteúdo de `Index.source.html` para o arquivo `Index.html` do Google e publique nova versão da implantação. Não copie o index.html de redirecionamento.
 
 # Bar da Virada 2027
