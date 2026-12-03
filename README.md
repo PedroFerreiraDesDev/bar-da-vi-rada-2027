@@ -1,14 +1,17 @@
+> **Implantação informada pelo organizador:** https://script.google.com/macros/s/AKfycbyK-1a5YwDtQgc1HLR2UxC4I2PYcZidEr5erF85ewcMmqCsaHpDM1I0UgnGipXNURzP/exec
+> O arquivo `index.html` agora redireciona para o aplicativo oficial. A interface completa está preservada em `Index.source.html`. Para atualizar a interface no Apps Script, copie o conteúdo de `Index.source.html` para o arquivo `Index.html` do Google e publique nova versão da implantação. Não copie o index.html de redirecionamento.
+
 # Bar da Virada 2027
 
 24 opções de drinks, receitas completas por porção, referências fotográficas externas, gesto de arrastar com rotação, inspirado no Tinder, e botões de acessibilidade, qualquer quantidade de favoritos (1 a 24) por cédula, revisão e confirmação definitiva. Sugestões de receitas ou ingredientes ficam em uma lista para avaliação.
 
 ## GitHub Pages
-Em Settings > Pages, selecione Deploy from a branch, main, /(root). O HTML sozinho é uma prévia local: votos, sugestões e bloqueio dependem do navegador, não são compartilhados.
+Em Settings > Pages, selecione Deploy from a branch, main, /(root). O arquivo Index.source.html sozinho é uma prévia local: votos, sugestões e bloqueio dependem do navegador, não são compartilhados.
 
 ## Votação compartilhada (Google Apps Script)
 1. Crie ou abra seu projeto em https://script.google.com/.
 2. Cole o conteúdo atualizado de Code.gs no arquivo de código.
-3. Crie ou atualize o arquivo HTML chamado Index com o conteúdo de index.html.
+3. Crie ou atualize o arquivo HTML chamado Index com o conteúdo de Index.source.html.
 4. No editor, execute manualmente gerarConvites_ como proprietário e autorize. O registro de execução exibirá 30 códigos individuais. Se necessário, altere a quantidade na função antes de executá-la. Não publique os códigos no repositório ou em mensagem coletiva.
 5. Implantar > Nova implantação (ou gerenciar implantação existente e selecionar nova versão) > Aplicativo da Web. Executar como: Eu. Acesso: Qualquer pessoa, se disponível.
 6. Compartilhe o endereço /exec e envie um código exclusivo a cada participante, em privado. Teste o mesmo código em dois navegadores: após confirmar, a segunda tentativa deve retornar a cédula já registrada, sem adicionar votos. Para compartilhar o endereço GitHub Pages, substitua a entrada por um redirecionamento ao /exec após a implantação.
