@@ -3,7 +3,7 @@
 
 # Bar da Virada 2027
 
-**Versão atual: 07.** As instruções de convites manuais e confirmação editável das versões anteriores foram substituídas pelo fluxo abaixo.
+**Versão atual: 08.** As instruções de convites manuais e confirmação editável das versões anteriores foram substituídas pelo fluxo abaixo.
 
 24 opções de drinks, receitas completas por porção, referências fotográficas externas, gesto de arrastar com rotação, inspirado no Tinder, e botões de acessibilidade, qualquer quantidade de favoritos (1 a 24) por cédula, revisão e confirmação editável. Sugestões de receitas ou ingredientes ficam em uma lista para avaliação.
 
@@ -34,3 +34,11 @@ As compras são consolidadas por ingrediente antes do arredondamento. Destilados
 - Os preços e ajustes de compra são locais ao navegador, não compartilhados. O submenu Preços permite editar individualmente, aplicar um percentual global e restaurar os valores originais. A lista copiada contém os itens incluídos, total e rateio.
 - O armazenamento oficial de votos depende da implantação do Apps Script. Cada identificador aceita uma cédula editável, com 1 a 24 escolhas. Os registros persistem nas propriedades do projeto até serem removidos ou o projeto ser excluído. O ranking público mostra somente totais; o organizador pode exportar os identificadores e escolhas, sem nomes obrigatórios.
 - Para exportar uma cópia dos votos individuais, execute manualmente exportarVotos_ no editor Apps Script e autorize o acesso ao Google Sheets. O registro da execução mostra a URL de uma nova planilha privada. Cada linha inclui o código, as escolhas e colunas por drink. Não publique a planilha nem compartilhe os códigos; o export é um retrato do momento, não uma sincronização contínua.
+
+## Versão 08 — recuperação simplificada e administração
+- Novos participantes recebem um identificador aleatório de 12 caracteres Crockford Base32, apresentado em três blocos de quatro. Identificadores anteriores de 16/32 caracteres continuam aceitos para não perder votos. A recuperação é opcional, e o código deve ficar privado.
+- Nome ou apelido opcional na confirmação; aparece apenas para o próprio participante e no painel autenticado. Não há login obrigatório nem garantia de uma pessoa física por navegador.
+- No editor Apps Script, abra Configurações do projeto (engrenagem) > Propriedades do script > Adicionar propriedade. Nome: ADMIN_PASSWORD; valor: senha privada de pelo menos 12 caracteres, preferencialmente aleatória e exclusiva. Nunca coloque a senha no GitHub, no HTML, em mensagens coletivas ou na URL. Salve.
+- Substitua Código.gs e Index.html com as fontes atualizadas do repositório (Code.gs e Index.source.html). Em Implantar > Gerenciar implantações, edite a implantação vinculada ao GitHub e publique Nova versão. Não use index.html, que é apenas um redirecionamento. Desative implantações antigas desnecessárias, especialmente se contiverem funções públicas temporárias de geração de convites.
+- Na interface, abra Administração no rodapé e informe a senha. A validação e as exclusões são feitas no servidor. O painel permite consultar votos, excluir individualmente com confirmação ou digitar ZERAR para remover todos os votos. Receitas, sugestões e apoios permanecem. Participantes removidos podem votar novamente; não há bloqueio permanente. A senha fica em memória apenas enquanto o painel está aberto e o servidor limita tentativas incorretas.
+- Testes simulados: atualização de voto, recuperação do código formatado, rejeição de senha incorreta, exclusão individual, reset e preservação de sugestões. Falta validar a implantação real.
