@@ -3,7 +3,7 @@
 
 # Bar da Virada 2027
 
-**Versão atual: 12.** As instruções de convites manuais e confirmação editável das versões anteriores foram substituídas pelo fluxo abaixo.
+**Versão atual: 13.** As instruções de convites manuais e confirmação editável das versões anteriores foram substituídas pelo fluxo abaixo.
 
 24 opções de drinks, receitas completas por porção, referências fotográficas externas, gesto de arrastar com rotação, inspirado no Tinder, e botões de acessibilidade, qualquer quantidade de favoritos (1 a 24) por cédula, revisão e confirmação editável. Sugestões de receitas ou ingredientes ficam em uma lista para avaliação.
 
@@ -64,3 +64,7 @@ As compras são consolidadas por ingrediente antes do arredondamento. Destilados
 ## Versão 12 — tutorial e ajuda
 - Tutorial de cinco etapas no primeiro acesso deste navegador, com demonstrações animadas, navegação entre etapas, opção de pular e repetir. Não altera votos. Botão ? disponível em todas as abas; tutorial respeita preferência de movimento reduzido.
 - Interface V12 mantém servidor V10. Atualize apenas Index.html (fonte Index.source.html), salve e publique nova versão. Sintaxe e IDs verificados; visual em produção ainda precisa de teste.
+
+## Versão 13 — tutorial de todas as abas
+- 12 etapas animadas, divididas em Votar, Parcial, Ideias e Compras. Ajuda contextual abre a etapa da aba/subaba atual; capítulos permitem navegar diretamente. O novo tutorial aparece uma vez por navegador, sem alterar votos, sugestões, preços ou simulações. Exemplos são ilustrativos e não registram interações reais.
+- Atualizar somente Index.html com Index.source.html. Servidor V10 permanece compatível. Sintaxe JavaScript, 12 etapas e referências de IDs validadas; teste visual na implantação ainda necessário.
